@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.inFolder("GitHub Trending/项目")
+views:
+  - type: table
+    name: 今日热门
+    order:
+      - file.name
+      - category
+      - language
+      - stars_today
+      - stars
+      - days_on_trending
+      - last_seen
+    sort:
+      - property: stars_today
+        direction: DESC
+  - type: table
+    name: 按分类分组
+    groupBy:
+      property: category
+      direction: ASC
+    order:
+      - file.name
+      - language
+      - stars
+      - first_seen
+      - last_seen
+      - days_on_trending
+  - type: table
+    name: 连续上榜（天数降序）
+    order:
+      - file.name
+      - category
+      - stars
+      - days_on_trending
+      - first_seen
+      - last_seen
+    sort:
+      - property: days_on_trending
+        direction: DESC
