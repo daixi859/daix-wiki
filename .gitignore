@@ -1,0 +1,27 @@
+# ===== Obsidian 设备相关，不需要入库 =====
+
+# 工作区状态：窗口布局、打开过的文件、光标位置，每次用 Obsidian 都会变，纯本地状态
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# 缓存
+.obsidian/cache
+
+# 回收站（设置里"删除的文件"选了放到 .trash 时产生）
+.trash/
+
+# ===== 第三方插件的运行时数据（插件本体 main.js/manifest.json 建议保留入库）=====
+# data.json 是插件本地配置，部分插件（如 obsidian-git、Copilot 类）会在里面存 token/密钥，默认不入库
+.obsidian/plugins/*/data.json
+.obsidian/plugins/obsidian-git/.git-credentials*
+# Smart Connections 等插件的向量索引缓存
+.smart-env/
+
+# ===== 同步/插件产生的冲突报告 =====
+*sync-conflict*
+conflict-files-obsidian-git.md
+
+# ===== 操作系统垃圾文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
