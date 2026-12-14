@@ -3,11 +3,11 @@ repo: NousResearch/hermes-agent
 url: https://github.com/NousResearch/hermes-agent
 language: Python
 category: AI 工程
-stars: 270422
-stars_today: 384
+stars: 271672
+stars_today: 576
 first_seen: 2026-12-11
-last_seen: 2026-12-11
-days_on_trending: 1
+last_seen: 2026-12-14
+days_on_trending: 2
 tags:
   - github-trending
   - ai-engineering
@@ -31,6 +31,7 @@ Nous Research 的『与你一起成长的 Agent』框架。
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-11 | 384 | 270,422 |
+| 2026-12-14 | 576 | 271,672 |
 
 ## 笔记
 
@@ -39,4 +40,5 @@ Nous Research 的『与你一起成长的 Agent』框架。
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]

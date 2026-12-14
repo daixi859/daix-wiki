@@ -3,11 +3,11 @@ repo: mksglu/context-mode
 url: https://github.com/mksglu/context-mode
 language: JavaScript
 category: AI 工程
-stars: 36006
-stars_today: 438
+stars: 39099
+stars_today: 1059
 first_seen: 2026-12-11
-last_seen: 2026-12-11
-days_on_trending: 1
+last_seen: 2026-12-14
+days_on_trending: 2
 tags:
   - github-trending
   - ai-engineering
@@ -31,6 +31,7 @@ tags:
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-11 | 438 | 36,006 |
+| 2026-12-14 | 1,059 | 39,099 |
 
 ## 笔记
 
@@ -39,5 +40,6 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]
 - 对比研究：[[GitHub Trending/对比研究/上下文压缩方案对比|上下文压缩方案对比]]（vs billion-context / DSH compaction）

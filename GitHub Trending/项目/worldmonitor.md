@@ -3,11 +3,11 @@ repo: koala73/worldmonitor
 url: https://github.com/koala73/worldmonitor
 language: TypeScript
 category: AI 应用
-stars: 92485
-stars_today: 239
+stars: 94186
+stars_today: 604
 first_seen: 2026-12-11
-last_seen: 2026-12-11
-days_on_trending: 1
+last_seen: 2026-12-14
+days_on_trending: 2
 tags:
   - github-trending
   - ai-app
@@ -31,6 +31,7 @@ tags:
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-11 | 239 | 92,485 |
+| 2026-12-14 | 604 | 94,186 |
 
 ## 笔记
 
@@ -39,4 +40,5 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-11|2026-12-11]]
