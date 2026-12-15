@@ -3,11 +3,11 @@ repo: abhinavxd/libredesk
 url: https://github.com/abhinavxd/libredesk
 language: Go
 category: 基础设施
-stars: 4215
-stars_today: 134
+stars: 4963
+stars_today: 768
 first_seen: 2026-12-14
-last_seen: 2026-12-14
-days_on_trending: 1
+last_seen: 2026-12-15
+days_on_trending: 2
 tags:
   - github-trending
   - infrastructure
@@ -31,6 +31,7 @@ tags:
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-14 | 134 | 4,215 |
+| 2026-12-15 | 768 | 4,963 |
 
 ## 笔记
 
@@ -39,4 +40,5 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-15|2026-12-15]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
