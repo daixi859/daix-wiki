@@ -3,11 +3,11 @@ repo: heygen-com/hyperframes
 url: https://github.com/heygen-com/hyperframes
 language: TypeScript
 category: AI 应用
-stars: 104154
-stars_today: 1514
+stars: 106755
+stars_today: 3193
 first_seen: 2026-12-15
-last_seen: 2026-12-15
-days_on_trending: 1
+last_seen: 2026-12-16
+days_on_trending: 2
 tags:
   - github-trending
   - ai-app
@@ -31,6 +31,7 @@ tags:
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-15 | 1,514 | 104,154 |
+| 2026-12-16 | 3,193 | 106,755 |
 
 ## 笔记
 
@@ -39,4 +40,5 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-15|2026-12-15]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-16|2026-12-16]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-15|2026-12-15]]

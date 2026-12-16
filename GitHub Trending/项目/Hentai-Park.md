@@ -3,11 +3,11 @@ repo: twobirdsfly/Hentai-Park
 url: https://github.com/twobirdsfly/Hentai-Park
 language: TypeScript
 category: 内容聚合
-stars: 14933
-stars_today: 3377
+stars: 17301
+stars_today: 2654
 first_seen: 2026-12-14
-last_seen: 2026-12-15
-days_on_trending: 2
+last_seen: 2026-12-16
+days_on_trending: 3
 tags:
   - github-trending
   - content
@@ -32,6 +32,7 @@ tags:
 | --- | --- | --- |
 | 2026-12-14 | 1,646 | 11,742 |
 | 2026-12-15 | 3,377 | 14,933 |
+| 2026-12-16 | 2,654 | 17,301 |
 
 ## 笔记
 
@@ -40,5 +41,5 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-15|2026-12-15]]
-- 历史榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-16|2026-12-16]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]、[[GitHub Trending/榜单/2026-12-15|2026-12-15]]

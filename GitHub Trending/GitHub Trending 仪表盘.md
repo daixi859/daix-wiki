@@ -32,23 +32,26 @@ GitHub Trending/
 
 ## 最近榜单
 
+- [[GitHub Trending/榜单/2026-12-16|2026-12-16]]（11 个项目）
 - [[GitHub Trending/榜单/2026-12-15|2026-12-15]]（13 个项目）
 - [[GitHub Trending/榜单/2026-12-14|2026-12-14]]（12 个项目）
-- [[GitHub Trending/榜单/2026-12-11|2026-12-11]]（12 个项目）
 
 ## 按分类浏览
 
 ### AI 工程
 
 - [[GitHub Trending/项目/hindsight|hindsight]] — 会学习的 Agent 记忆系统（Agent Memory That Learns…（69,932⭐）
-- [[GitHub Trending/项目/context-mode|context-mode]] — 本地插件：把工具输出挡在编码 Agent 的上下文窗口之外（沙箱 + SQLit…（40,317⭐）
-- [[GitHub Trending/项目/hermes-agent|hermes-agent]] — Nous Research 的『与你一起成长的 Agent』框架。…（272,291⭐）
+- [[GitHub Trending/项目/context-mode|context-mode]] — 本地插件：把工具输出挡在编码 Agent 的上下文窗口之外（沙箱 + SQLit…（41,188⭐）
+- [[GitHub Trending/项目/hermes-agent|hermes-agent]] — Nous Research 的『与你一起成长的 Agent』框架。…（273,028⭐）
 - [[GitHub Trending/项目/sf-skills|sf-skills]] — Salesforce 官方精选的 Agent Skills 集合，为 Agent…（1,411⭐）
 - [[GitHub Trending/项目/ponytail|ponytail]] — 让 AI 编码助手像最懒的资深开发者一样写最少代码…（212,002⭐）
 - [[GitHub Trending/项目/PraisonAI|PraisonAI]] — 可完全离线运行的私有 AI Agent 框架…（10,293⭐）
 - [[GitHub Trending/项目/skills|skills]] — OpenAI 官方 Codex Agent Skills 目录…（29,852⭐）
 - [[GitHub Trending/项目/free-claude-code|free-claude-code]] — 免费使用 Claude Code、Codex、OpenCode 等 10 余种 Agent 的多模型工具…（80,010⭐）
 - [[GitHub Trending/项目/openai-cookbook|openai-cookbook]] — OpenAI API 示例与指南…（78,118⭐）
+- [[GitHub Trending/项目/superpowers|superpowers]] — 面向编码 Agent 的开发方法论：可组合 skills 驱动「先对齐规格再写…（338,516⭐）
+- [[GitHub Trending/项目/mattpocock-skills|mattpocock-skills]] — 工程师向 Agent Skills 合集：小而可组合、模型无关…（348,295⭐）
+- [[GitHub Trending/项目/plugins|plugins]] — OpenAI 官方 Codex 插件示例合集…（9,207⭐）
 
 ### 本地推理
 
@@ -62,7 +65,7 @@ GitHub Trending/
 - [[GitHub Trending/项目/LangBot|LangBot]] — 让 AI 在聊天里干活：Workflow、Agent、知识库编排、插件系统，接入…（22,311⭐）
 - [[GitHub Trending/项目/worldmonitor|worldmonitor]] — 开源实时全球情报仪表盘 + REST API + MCP 服务器：地缘政治、冲突…（94,186⭐）
 - [[GitHub Trending/项目/minimax-code|minimax-code]] — MiniMax Code：在成本与注意力约束下交付智能。…（3,126⭐）
-- [[GitHub Trending/项目/hyperframes|hyperframes]] — 开源 AI 视频编辑器：HTML 写脚本、渲染 MP4，可用 Claude Code / Codex 或免费 Studio 应用重剪任意视频。…（104,154⭐）
+- [[GitHub Trending/项目/hyperframes|hyperframes]] — 开源 AI 视频编辑器：HTML 写脚本、渲染 MP4，可用 Claude Code / Codex 或免费 Studio 应用重剪任意视频。…（106,755⭐）
 
 ### 开发框架
 
@@ -79,22 +82,24 @@ GitHub Trending/
 - [[GitHub Trending/项目/security-audit-skill|security-audit-skill]] — Cloudflare 多阶段安全审计 Agent Skill，产出可独立验证的机器可读发现…（87,049⭐）
 - [[GitHub Trending/项目/shannon|shannon]] — AI 渗透测试员：读源码找攻击路径并跑真实漏洞利用…（54,061⭐）
 - [[GitHub Trending/项目/blackbird|blackbird]] — OSINT：按用户名或邮箱反查社交账号…（10,881⭐）
+- [[GitHub Trending/项目/Decepticon|Decepticon]] — 自主红队 Agent：LLM 规划攻击链并执行真实漏洞利用…（16,072⭐）
 
 ### 基础模型
 
-- [[GitHub Trending/项目/Kronos|Kronos]] — 面向『金融市场的语言』的基座模型…（49,073⭐）
+- [[GitHub Trending/项目/Kronos|Kronos]] — 面向『金融市场的语言』的基座模型…（49,453⭐）
 
 ### 内容聚合
 
-- [[GitHub Trending/项目/Hentai-Park|Hentai-Park]] — 跨平台成人内容聚合客户端…（14,933⭐）
+- [[GitHub Trending/项目/Hentai-Park|Hentai-Park]] — 跨平台成人内容聚合客户端…（17,301⭐）
 
 ### 游戏
 
-- [[GitHub Trending/项目/horizon|horizon]] — 用 Rust 重写的 Minecraft 26.3。…（12,890⭐）
+- [[GitHub Trending/项目/horizon|horizon]] — 用 Rust 重写的 Minecraft 26.3。…（14,002⭐）
 
 ### 工具
 
 - [[GitHub Trending/项目/scrcpy|scrcpy]] — 在电脑上显示并控制 Android 设备。…（157,790⭐）
+- [[GitHub Trending/项目/rusty-teams|rusty-teams]] — Rust + GPUI 写的原生 Microsoft Teams 客户端…（1,876⭐）
 
 ## 数据视图
 

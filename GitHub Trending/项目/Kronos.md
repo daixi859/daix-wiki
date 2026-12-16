@@ -3,11 +3,11 @@ repo: shiyu-coder/Kronos
 url: https://github.com/shiyu-coder/Kronos
 language: Python
 category: 基础模型
-stars: 49073
-stars_today: 67
+stars: 49453
+stars_today: 76
 first_seen: 2026-12-14
-last_seen: 2026-12-14
-days_on_trending: 1
+last_seen: 2026-12-16
+days_on_trending: 2
 tags:
   - github-trending
   - foundation-model
@@ -31,6 +31,7 @@ tags:
 | 日期 | 今日 ⭐ | 总 ⭐ |
 | --- | --- | --- |
 | 2026-12-14 | 67 | 49,073 |
+| 2026-12-16 | 76 | 49,453 |
 
 ## 笔记
 
@@ -39,4 +40,5 @@ tags:
 ## 相关
 
 - [[GitHub Trending/GitHub Trending 仪表盘|📈 仪表盘]]
-- 当日榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
+- 当日榜单：[[GitHub Trending/榜单/2026-12-16|2026-12-16]]
+- 历史榜单：[[GitHub Trending/榜单/2026-12-14|2026-12-14]]
